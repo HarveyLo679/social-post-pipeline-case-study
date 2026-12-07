@@ -2,7 +2,7 @@
 
 # Social Post Pipeline
 
-> This repo is a case study only and **contains no source code** (proprietary software).
+> This repo is a case study only and **contains no source code**.
 
 ## Problem and outcome
 
